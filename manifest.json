@@ -1,0 +1,15 @@
+{
+  "name": "Sparsh Master",
+  "short_name": "Sparsh Master",
+  "description": "Master overview portal for all four Sparsh physiotherapy units (display-only).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e4f2dc",
+  "theme_color": "#1e8e1e",
+  "icons": [
+    { "src": "./sparshmaster.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./sparshmaster.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
